@@ -1,0 +1,12 @@
+{
+  "client_id": "https://raw.githubusercontent.com/k05m0navt/life-os-zenmoney-client/main/client.json",
+  "client_name": "Life OS",
+  "client_uri": "https://github.com/k05m0navt/life-os-zenmoney-client",
+  "redirect_uris": [
+    "http://127.0.0.1:45987/callback",
+    "http://localhost:45987/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
